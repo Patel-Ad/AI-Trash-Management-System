@@ -1,0 +1,41 @@
+# ============================================================
+# requirements.txt — Campus Trash Management System
+# Python 3.14
+# ============================================================
+
+# ── API Server ───────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pydantic==2.10.3
+python-dotenv==1.0.1
+httpx==0.28.1
+
+# ── Database ─────────────────────────────────────────────
+mysql-connector-python==9.1.0
+
+# ── Computer Vision ──────────────────────────────────────
+ultralytics==8.3.52        # YOLOv11
+opencv-python==4.10.0.84
+Pillow==11.1.0
+numpy==2.1.0
+
+# ── Dashboard (PyQt6) ────────────────────────────────────
+PyQt6==6.8.1
+PyQt6-Qt6==6.8.1
+pyqtgraph==0.13.7          # real-time charts
+
+# ── Admin (Tkinter) ──────────────────────────────────────
+# tkinter is stdlib — no install needed
+# Optional nicer theme:
+# ttkbootstrap==1.10.1
+
+# ── WebSocket client (for camera agents) ─────────────────
+websocket-client==1.8.0
+
+# ── Misc ─────────────────────────────────────────────────
+python-multipart==0.0.19   # FastAPI file uploads
+aiofiles==24.1.0
+redis==5.2.1               # optional event queue
+pyqt6-sip
