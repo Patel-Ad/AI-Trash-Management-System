@@ -1,4 +1,4 @@
-AI-Based Trash Management System
+AI-Based Trash Management System <br>
 This project is an intelligent waste sorting solution designed to address environmental sustainability challenges using artificial intelligence. By leveraging machine learning and computer vision, the system automatically detects, identifies, and classifies various types of waste materials (such as plastics, paper, glass, and organic waste) into their correct disposal categories.
 Key Features:
 Automated Waste Classification: Utilizes trained machine learning models to identify materials in real-time.
